@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Poll-form">
     <meta name="author" content="Laurie Stacey">
-    <link rel="stylesheet" href="">
+    <title>WDD 130 | HTML Form - User Poll</title>
+    <link rel="stylesheet" href="styles/poll-form.css">
+    </head>
     <body>
         <header>
             <h1>WDD130 | HTML Form - User Poll</h1>
@@ -19,12 +21,7 @@
             <label for="useremail">Email:</label>
             <input type="email" id="useremail" name="useremail" required>
             </fieldset>
-            <label for="quantity">Select Quantity</label>
-            <select name="quantity" id="quantity">
-                <option value="1">One</option>
-                <option value="2">Two</option>
-                <option value="3">Three</option>
-            </select>
+        
             <fieldset>
                 <legend>Questions</legend>
                 <label for="browser">What is your favorite internet browser?</label>
@@ -38,7 +35,7 @@
                 <label for="pet">Do you have a household pet?</label>
                 <input type="checkbox" id="pet" name="pet">
                 <label for="places">List the places you have lived:</label>
-               <textarea id="places" name="places" rows="4" placeholder"Los Angeles California, London England, New York, New York"></textarea>
+               <textarea id="places" name="places" rows="4" placeholder="Los Angeles California, London England, New York, New York"></textarea>
             </fieldset>
             <button type="submit">Submit Poll</button>
            </form> 

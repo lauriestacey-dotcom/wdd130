@@ -1,0 +1,135 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.1rem;
+  color: #171616;
+  background-color: #fafbfd;
+}
+
+
+header {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 650px;
+}
+
+
+h1 {
+  margin: 1.5rem 1rem;
+  font-size: 1.6rem;
+  color: #2d61af;
+  text-align: center;
+}
+
+
+form {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 1.25rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+  display: grid;
+}
+
+
+fieldset {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0.75rem;
+  border: 1px solid #6c515b;
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+}
+
+legend {
+  padding: 0 0.5rem;
+  color: #b2ab26;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+
+label,
+input,
+button,
+select,
+textarea {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+label {
+  text-align: left;
+  padding-right: 1rem;
+}
+
+
+input,
+select,
+textarea {
+  padding: 0.6rem;
+  font-size: 1rem;
+  border: 1px solid #949094;
+  border-radius: 0.35rem;
+}
+
+
+input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  vertical-align: bottom;
+  justify-self: start; 
+}
+
+
+button {
+  margin: 1rem 0.75rem 0.5rem;
+  background-color: #2a608d;
+  color: #fafbfd;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.85rem;
+  font-size: 1.15rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover,
+button:focus-visible {
+  background-color: #115e59; 
+}
+
+
+footer {
+  margin: 1.5rem auto 1rem;
+  padding-top: 0.75rem;
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #301254;
+  border-top: 1px solid #cbd5e1;
+}
+
+.form-item {
+  display: grid;
+  align-items: center;
+}
+
+.label-wide {
+  grid-template-columns: 3fr 1fr;
+  margin: 0.5rem 0;
+}
+
+.label-narrow {
+  grid-template-columns: 1fr 2fr;
+}
