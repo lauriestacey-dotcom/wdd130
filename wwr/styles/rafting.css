@@ -1,6 +1,6 @@
 :root {
     --primary-color: #1b4332;
-    --secondary-color: #779404;
+    --secondary-color: #4a5d00;
     --accent1-color: #e9e9c9;
     --accent2-color: #f8f9fa;
     --dark-text: #1b1b1b;
@@ -79,8 +79,7 @@ h1 {
     padding: 16px;
     border: 2px solid var(--secondary-color);
     text-align: center;
-    opacity: 0.85;
-    background-color: var(--accent1-color);
+    background-color: rgba(233, 233, 201, 0.9);
     color: var(--dark-text);
     font-family: var(--heading-font);
 }
@@ -185,3 +184,128 @@ footer {
     width: 30px;
     height: auto;
 }
+
+.contact-info {
+    text-align: center;
+    margin: 1.5rem 0;
+    line-height: 1.5;
+}
+
+.contact-info h1 {
+    position: static;
+    margin-bottom: 0.75rem;
+
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.map-container {
+    height: 100%;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+}
+
+.contact-grid form {
+    display: grid;
+    gap: 1rem;
+}
+
+.form-item {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.form-item-column {
+    display: grid;
+    gap: 0.4rem;
+}
+
+.radio-group {
+    display: grid;
+    gap: 0.4rem;
+    padding: 0.75rem; 
+    border: 1px solid #ccc;
+    border-radius: 4px; 
+
+}
+.radio-group label,
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.contact-grid input[type="text"], 
+.contact-grid input[type="email"],
+.contact-grid textarea {
+    padding: 0.5rem;
+    border: 1px solid #999;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.contact-grid button[type="submit"] {
+    padding: 0.75rem 1.25rem;
+    background-color: var(--primary-color, #1b4965);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-grid button[type="submit"]:hover {
+    background-color: var(--secondary-color); 
+    color: #f8f9fa;
+}
+
+.employees {
+    margin: 2.5rem 0;
+    padding: 1.5rem;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+.employees h2 {
+    margin-bottom: 1.5rem;
+}
+
+.employee-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.employee-gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.employee-gallery figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+

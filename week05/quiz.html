@@ -1,36 +1,46 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Quiz</title>
-    <meta name="description"
-      content="Week05 online quiz about HTML and CSS with 4 or more questions about these concepts.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Form Example</title>
+    <meta name="description" content="A simple quiz form example for week 5.">
     <meta name="author" content="Laurie Stacey">
     <link rel="stylesheet" href="styles/quiz.css">
 </head>
+
 <body>
-    <header>
-        <h1>Quiz</h1>
-    </header>
-    <main>
-        <form>
-            <div class="form item">
-                <label for="q1"><span class="question text">1.</span>What does HTML stand for?</span></label>
-            </div>
+<main>
+    <h1>Quiz Form Example</h1>
+    <form action="#">
+        <fieldset>
+                <legend>Input Fields</legend>
+                <label for="q1"><span class="number">1.</span> What HTML link tag is required inside the head section to connect an external stylesheet named styles.css to your webpage?</label>
+                <input type="text" id="q1" name="q1">
+        
+                <label for="q2"><span class="number">2.</span> What is difference between margin and padding in the CSS Box Model?</label>
+                <textarea name="q2" id="q2"></textarea>
+    
+                <label for="q3"><span class="number">3.</span> What CSS selector targets a single, unique HTML element on a page using the # symbol?</label>
+                <select name="q3" id="q3">
+                    <option selected disabled>Choose one...</option>
+                    <option value="1">A. element (type) selector</option>
+                    <option value="2">B. class selector</option>
+                    <option value="3">C. id selector</option>
+                    <option value="4">D. contrast selector</option>
+                </select>
+
+                <label for="q4"><span class="number">4.</span> How many heading levels are available in HTML 5?</label>
+                <input type="number" id="q4" name="q4">
+
+                <label for="q5"><span class="number">5.</span> What is the bottom margin given for the following declaration below?</label>
+                <p class="code">margin: 10px 5px 15px;</p>
+                <input type="text" id="q5" name="q5">
+                
+                <button type="submit">Submit Quiz</button>
+            </fieldset>
         </form>
-        <section class="quiz">
-            <h2>HTML and CSS Quiz</h2>
-            <form action="submit-quiz.php" method="post">
-                <fieldset>
-                    <legend>Question 1: What does HTML stand for?</legend>
-                    <label><input type="radio" name="q1" value="a"> Hyper Text Markup Language</label><br>
-                    <label><input type="radio" name="q1" value="b"> Home Tool Mechanical Language</label><br>
-                    <label><input type="radio" name="q1" value="c"> High Tech Modern Language</label><br>
-                    <label><input type="radio" name="q1" value="d"> Hyperlink Text Markup Language</label><br>
-                </fieldset>
-            </form>
-        </section>
     </main>
 </body>
+</html>
 
