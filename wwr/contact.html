@@ -1,105 +1,117 @@
 <!DOCTYPE html>
 <html lang="en-US">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Contact Us - Whitewater Rafting Adventure Co.</title>
-    <meta name="description" content="Contact White Water Rafting by phone, email, or our online form; the fastest way to reach our team for trip planning, reservations, and river questions.">
+    <title>Contact Us - Whitewater Adventure Company</title>
+    <meta name="description"
+      content="Plan your luxury river escape in Local Host, California. Contact Whitewater Adventure Company for trip details and reservations.">
     <meta name="author" content="Laurie Stacey">
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
 <body>
     <header>
-        <img src="images/company.avif" alt="Whitewater Rafting Adventure Company Logo">
+        <img src="images/crossed-oars.avif" alt="Whitewater Adventure Company Logo">
         <nav class="navigation">
-                <a href="index.html">Home</a>
-                <a href="about.html">About Us</a>
-                <a href="trips.html">Trips</a>
-                <a href="contact.html">Contact Us</a>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html" aria-current="page">Contact Us</a>
         </nav>
     </header>
 
     <main>
         <div class="contact-info">
-        <h1>White Water Rafting Company</h1>
-        <p><span class="bold">Address:</span>
-            127 River Loop, Suite 1
-            Local Host, California</p>
-            <p>+1 (555) 010-1010</p>
-            <p>info@whitewater.com</p>
+            <h1>Get in Touch</h1>
+            <p>127 River Loop, Suite 1, Local Host, CA</p>
+            <p>+1 (555) 010-1010 &bull; info@whitewater.com</p>
         </div>
 
         <div class="contact-grid">
             <div class="map-container">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d43015.13001353226!2d-122.44166191536951!3d38.949970078289404!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sCache%20Creek!5e0!3m2!1sen!2sus!4v1796021701360!5m2!1sen!2sus" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                <iframe title="Map showing Whitewater Adventure Company location near Cache Creek"
+                  src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d43015.13001353226!2d-122.44166191536951!3d38.949970078289404!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sCache%20Creek!5e0!3m2!1sen!2sus!4v1796021701360!5m2!1sen!2sus"
+                  allowfullscreen="" loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
-        <form>
-        <div class="form-item">
-                <label for="username">Name</label>
-                <input type="text" id="username" name="username" placeholder="Your full name" required>
-        </div>
+            <form action="#" method="post">
+                <div class="form-item">
+                    <label for="username">Name</label>
+                    <input type="text" id="username" name="username" placeholder="Your full name"
+                      required>
+                </div>
 
-        <div class="form-item">
-                <label for="useremail">Email</label>
-                <input type="email" id="useremail" name="useremail"
-                placeholder="ada@example.com" required>
-        </div>
+                <div class="form-item">
+                    <label for="useremail">Email</label>
+                    <input type="email" id="useremail" name="useremail"
+                      placeholder="you@example.com" required>
+                </div>
 
-            <fieldset class="radio-group">
-            <legend>Message Purpose</legend>
-            <label for="purpose-general"> 
-                <input type="radio" id="purpose-general" name="purpose" value="general" required>General Inquiry
-            </label>
-            <label for="purpose-reservation">
-                <input type="radio" id="purpose-reservation" name="purpose" value="reservation">Reservation Question
-            </label>
-            <label for="purpose-suggestion">
-            <input type="radio" id="purpose-suggestion" name="purpose" value="suggestion">Website Suggestion
-            </label>
-        </fieldset>
+                <fieldset class="radio-group">
+                    <legend>Message Purpose</legend>
+                    <label for="purpose-general">
+                        <input type="radio" id="purpose-general" name="purpose" value="general"
+                          checked>General Inquiry
+                    </label>
+                    <label for="purpose-reservation">
+                        <input type="radio" id="purpose-reservation" name="purpose"
+                          value="reservation">Reservation Question
+                    </label>
+                    <label for="purpose-suggestion">
+                        <input type="radio" id="purpose-suggestion" name="purpose"
+                          value="suggestion">Website Suggestion
+                    </label>
+                </fieldset>
 
-        <div class="form-item-column">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="4" placeholder="Type message here..." required></textarea>
-        </div>
+                <div class="form-item">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4"
+                      placeholder="Tell us about your ideal river trip..." required></textarea>
+                </div>
 
-        <div class="checkbox-item">
-            <input type="checkbox" id="newsletter" name="newsletter">
-            <label for="newsletter">Please subscribe me to the monthly newsletter</label>
-        </div>
-            
-            <button type="submit">Get in touch!</button>
-        </form>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Subscribe to our monthly river dispatch</label>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
         </div>
 
         <section class="employees">
-        <h2>We are here to serve you</h2>
-        <div class="employee-gallery">
-        <figure>
-            <img src="images/manager.webp" alt="Operations Manager">
-            <figcaption>Operations</figcaption>
-        </figure>
-        <figure>
-            <img src="images/helpful-employee.webp" alt="Reservations Specialist">
-            <figcaption>Guest Services</figcaption>
-        </figure>
-        <figure> 
-            <img src="images/team-lead.webp" alt="Team Leader">
-            <figcaption>Team Leader</figcaption>
-        </figure>
-        </div>
-    </section>
- 
+            <h2>We Are Here to Serve You</h2>
+            <div class="employee-gallery">
+                <figure>
+                    <img src="images/operation.webp" alt="Operations director smiling by the river"
+                      loading="lazy">
+                    <figcaption>Elena &mdash; Operations</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/guest-service.webp"
+                      alt="Guest services specialist welcoming rafters" loading="lazy">
+                    <figcaption>Maya &mdash; Guest Services</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/employee-man-happy.webp" alt="Lead river guide in rafting gear"
+                      loading="lazy">
+                    <figcaption>Marcus &mdash; Lead Guide</figcaption>
+                </figure>
+            </div>
+        </section>
     </main>
+
     <footer>
-        <p>&copy;2026  Whitewater Rafting Adventure Company  |  Laurie Stacey</p>
+        <p>&copy;2026 Whitewater Adventure Company | Laurie Stacey</p>
         <nav class="socialmedia">
-            <a href="https://facebook.com"><img src="images/facebook.webp" alt="Facebook"></a>
-            <a href="https://linkedin.com"><img src="images/linkedin.webp" alt="LinkedIn"></a>
-            <a href="https://instagram.com"><img src="images/instagram.webp" alt="Instagram"></a>
+            <a href="https://facebook.com"><img src="images/facebook-logo.webp" alt="Facebook"></a>
+            <a href="https://linkedin.com"><img src="images/linked-in-logo.webp" alt="LinkedIn"></a>
+            <a href="https://instagram.com"><img src="images/instagram-logo1.webp"
+                  alt="Instagram"></a>
         </nav>
-    
+
     </footer>
 </body>
+
 </html>

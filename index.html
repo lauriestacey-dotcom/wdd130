@@ -2,70 +2,102 @@
 <html lang="en-US">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Laurie Stacey | WDD 130 Personal Homepage</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home - Whitewater Adventure Company</title>
     <meta name="description"
-      content="An introductory home page about Laurie Stacey for WDD130, using web development and design skills for assignments and practice in this course.">
+      content="Guided whitewater river rafting trips, riverside camping, and custom family or corporate retreats in Local Host Canyon.">
     <meta name="author" content="Laurie Stacey">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
-      rel="stylesheet">
-    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
 <body>
     <header>
-        <nav>
-            <a href="#">Home</a>
-            <a href="wwr/">Rafting Website</a>
-            <a href="https://www.linkedin.com/in/laurie-reeves-stacey/">Profile</a><a
-              href="https://www.facebook.com/laurie.r.stacey">Additional Profile</a>
+        <img src="images/crossed-oars.avif" alt="Whitewater Adventure Company Logo">
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
         </nav>
     </header>
 
-    <div class="grid">
-        <main>
-            <h1>Laurie Stacey | WDD 130</h1>
-            <img src="images/profile.jpg" alt="Laurie Stacey Profile Picture" width="200">
-            <p>Hello! My name is Laurie Stacey, and I am from Fontana, California. I love swimming
-                in
-                the ocean, hiking mountains, and being in nature in general. I also enjoy spending
-                time
-                with family and friends. Some of my other interests include listening to music,
-                creating
-                interiors, artwork, reading, and playing games. When I am not busy studying or
-                working
-                on school assignments, I can also be found making something in the kitchen or
-                teaching
-                group fitness. I find joy in learning, challenging myself, and having new
-                experiences.
-            </p>
-            <ul class="box">
-                <li><a href="https://churchofjesuschristtemples.org/los-angeles-california-temple/"
-                      target="_blank" rel="noopener">Los Angeles California Temple</a></li>
-                <li><a href="https://churchofjesuschristtemples.org/phnom-penh-cambodia-temple/"
-                      target="_blank" rel="noopener">Phnom Penh Cambodia Temple</a></li>
-                <li><a href="churchofjesuschristtemples.org/redlands-california-temple"
-                      target="_blank" rel="noopener"> Redlands California Temple</a>
-                </li>
-            </ul>
-        </main>
-        <aside class="box">
-            <h2>California</h2>
-            <img src="images/big-sur.jpg" alt="Picture of Big Sur Coastline, California">
-            <p>California is the third largest state in the United States and the most
-                populous. This state has everything from mountains to deserts, rivers, lakes
-                to over a 1000 miles of Pacific Ocean coastline, sunshine, rain, and snow. It
-                is home to many points of interests and tourist destinations, including Sequoia
-                National Park, which includes the world's biggest tree, "General Sherman".
-            </p>
-        </aside>
-    </div>
+    <main>
+        <section class="home-hero">
+            <img src="images/turquoise-river-trees.webp"
+              alt="Rushing blue whitewater rapids through Local Host Canyon" class="home-hero-img">
+            <div class="home-hero-content">
+                <h1>Local Host Canyon Rapids &bull; Luxury Under the Stars</h1>
+                <p>WHITEWATER ADVENTURE COMPANY</p>
+                <a href="trips.html" class="btn-cta">Explore Our Trips</a>
+            </div>
+        </section>
+
+        <section class="home-section">
+            <div class="section-header">
+                <h2>Find Your Escape at the River</h2>
+                <p>Life moves fast, but we say ride it! Come to the river and find out what all the
+                    hype is about. Whether new to whitewater rafting or returning to the canyon, we
+                    have an adventure for you!</p>
+            </div>
+
+            <div class="cards-grid">
+                <article class="trip-card">
+                    <img src="images/misty.webp"
+                      alt="Rafting crew paddling through misty Class III rapids">
+                    <div class="trip-card-body">
+                        <h3>Thrilling Whitewater Rapids</h3>
+                        <p>Navigate exciting Class II–IV granite chutes through Local Host Canyon
+                            with
+                            certified river guides and all safety gear included.</p>
+                    </div>
+                </article>
+
+                <article class="trip-card">
+                    <img src="images/glassy.avif"
+                      alt="Calm evening water reflecting the cliffs in Local Host Canyon">
+                    <div class="trip-card-body">
+                        <h3>All-Inclusive Luxury Retreats</h3>
+                        <p>Extend your river run with peaceful evening floats, chef-prepared
+                            fireside meals, and overnight stays under dark canyon skies.</p>
+                    </div>
+                </article>
+
+                <article class="trip-card">
+                    <img src="images/family-fun.webp"
+                      alt="Group smiling together in a raft on calm river water">
+                    <div class="trip-card-body">
+                        <h3>Group Adventures</h3>
+                        <p>From scenic beginner floats to private celebrations and custom
+                            team-building events, we tailor every package to your group.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="newsletter-band">
+            <h2>Stay Connected</h2>
+            <p>Be the first to know about our exclusive offerings, perks, and news by subscribing to
+                our newsletter!</p>
+            <form class="subscribe-form" action="#" method="post">
+                <label for="subscriber-name">Full Name</label>
+                <input type="text" id="subscriber-name" name="subscriber-name" required>
+
+                <label for="subscriber-email">Email Address</label>
+                <input type="email" id="subscriber-email" name="subscriber-email" required>
+
+                <button type="submit" class="btn-subscribe">Submit</button>
+            </form>
+        </section>
+    </main>
+
     <footer>
-        <p>&copy; 2026 &#10070; Laurie Stacey &#10070; Fontana, California &#10070; </p>
+        <p>&copy;2026 Whitewater Adventure Company | Laurie Stacey</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com"><img src="images/facebook.webp" alt="Facebook"></a>
+            <a href="https://linkedin.com"><img src="images/linkedin.webp" alt="LinkedIn"></a>
+            <a href="https://instagram.com"><img src="images/instagram.webp" alt="Instagram"></a>
+        </nav>
     </footer>
 </body>
 
