@@ -1,6 +1,5 @@
 :root {
     --primary-river: #1B4965;
-    --primary-hover: #13354A;
     --accent-canyon: #D95D1E;
     --accent-hover: #B84B14;
     --bg-main: #FFFFFF;
@@ -230,7 +229,6 @@ form button[type="submit"]:hover {
     color: var(--text-dark);
 }
 
-/* ================= NEWSLETTER BAND ================= */
 .newsletter-band {
     background-color: var(--bg-sand);
     border: 1px solid var(--border-subtle);
@@ -301,7 +299,7 @@ form button[type="submit"]:hover {
     padding: 0 1rem;
 }
 
-.hero-content {
+.hero article {
     position: absolute;
     bottom: 1.5rem;
     left: 1.5rem;
@@ -310,17 +308,15 @@ form button[type="submit"]:hover {
     color: #FFFFFF;
     padding: 1.25rem;
     border-radius: 8px;
-    display: flex;
-    align-items: center;
-    gap: 1.25rem;
 }
 
-.hero-content img {
+.hero article img {
+    float: right;
     width: 110px;
     height: 110px;
     object-fit: cover;
     border-radius: 6px;
-    flex-shrink: 0;
+    margin-left: 1rem;
 }
 
 .history {
@@ -558,13 +554,17 @@ footer {
     gap: 0.75rem;
 }
 
+.socialmedia a {
+    text-decoration: none;
+}
+
 .socialmedia img {
     width: 28px;
     height: 28px;
 }
 
 @media (max-width: 640px) {
-    .hero-content {
+    .hero-article {
         position: static;
         border-radius: 0 0 10px 10px;
     }
